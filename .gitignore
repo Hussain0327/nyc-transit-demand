@@ -1,0 +1,30 @@
+# Data and database (never commit these)
+data/
+*.duckdb
+*.duckdb.wal
+
+# Secrets and environment
+.env
+.streamlit/secrets.toml
+*.local
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# dbt
+target/
+dbt_packages/
+logs/
+.user.yml
+
+# OS and editor
+.DS_Store
+.vscode/
+.idea/
